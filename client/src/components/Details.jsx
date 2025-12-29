@@ -17,15 +17,15 @@ const Details = () => {
         `https://api.themoviedb.org/3/movie/${id}?api_key=3aec63790d50f3b9fc2efb4c15a8cf99&language=en-US&append_to_response=credits,videos`
       )
       .then(function (res) {
-        console.log(res.data);
+        // console.log(res.data);
         setMovieDetail(res.data);
       });
   }, [id]);
 
-  console.log(movieDetail);
+  // console.log(movieDetail);
   const { title, genres, backdrop_path, videos, credits , popularity , vote_average , revenue} = movieDetail;
 
-  console.log(genres);
+  // console.log(genres);
 
   return (
     <>

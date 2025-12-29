@@ -9,13 +9,13 @@ function Banner() {
     const [films , setFilms] = useState([])
 
     useEffect(() => {
-      console.log("use effect fetched data");
+      // console.log("use effect fetched data");
       axios
         .get(
           `https://api.themoviedb.org/3/trending/movie/day?api_key=3aec63790d50f3b9fc2efb4c15a8cf99&language=en-US&page=1`
         )
         .then(function (res) {
-          console.log('Films', res.data.results);
+          // console.log('Films', res.data.results);
           setFilms(res.data.results);
         });
     }, []);

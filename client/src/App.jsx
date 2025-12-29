@@ -48,6 +48,7 @@ function App() {
             setWatchlist,
           }}
         >
+          <div className="min-h-screen bg-[#0b1220] text-gray-200">
           <NavBar />
 
           <Routes>
@@ -67,6 +68,7 @@ function App() {
 
             <Route path="/details/:id" element={<Details />} />
           </Routes>
+          </div>
         </MovieContext.Provider>
       </BrowserRouter>
     </>
